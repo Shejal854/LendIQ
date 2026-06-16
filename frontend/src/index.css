@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #F8FAFC; --bg2: #FFFFFF; --bg3: #F1F5F9;
+  --border: #E2E8F0; --border2: #CBD5E1;
+  --text: #0F172A; --text2: #475569; --text3: #94A3B8;
+  --blue: #2563EB; --blue-light: #EFF6FF; --blue-dark: #1D4ED8;
+  --green: #16A34A; --green-light: #F0FDF4;
+  --red: #DC2626; --red-light: #FEF2F2;
+  --amber: #D97706; --amber-light: #FFFBEB;
+  --font: 'Inter', sans-serif;
+  --radius: 8px; --radius-lg: 12px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.05);
+}
+body { font-family: var(--font); background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+input, select, textarea { font-family: var(--font); background: var(--bg2); border: 1px solid var(--border2); color: var(--text); border-radius: var(--radius); padding: 9px 12px; font-size: 14px; outline: none; width: 100%; transition: border-color .15s, box-shadow .15s; }
+input:focus, select:focus, textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+button { cursor: pointer; font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
+::-webkit-scrollbar { width: 5px; } ::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+.badge { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: 600; }
+.badge-low { background: #F0FDF4; color: #15803D; }
+.badge-medium { background: #FFFBEB; color: #B45309; }
+.badge-high { background: #FEF2F2; color: #B91C1C; }
+.badge-pending { background: #FFFBEB; color: #B45309; }
+.badge-approved { background: #F0FDF4; color: #15803D; }
+.badge-rejected { background: #FEF2F2; color: #B91C1C; }
+.badge-funded { background: #EFF6FF; color: #1D4ED8; }
+.badge-active { background: #F0FDF4; color: #15803D; }
+.badge-completed { background: #F0FDF4; color: #166534; }
+.badge-defaulted { background: #FEF2F2; color: #991B1B; }
